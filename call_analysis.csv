@@ -1,0 +1,13 @@
+Transcript,Summary,Sentiment
+"Customer: Hi, I just need to confirm my next billing date.
+Agent: Sure, give me a momentâ€¦ Okay, your next payment is scheduled for the 12th.
+Customer: Ok.","The customer called to confirm their next billing date, which was confirmed by the agent, the 12th.",Neutral
+"Customer: I am really frustrated! My flight was delayed for 6 hours yesterday and I got no updates.
+Agent: I am very sorry about that. Could I have your booking ID so I can check compensation options?
+Customer: It is 9A45K. Honestly, this ruined my plans.
+Agent: I completely understand your frustration. I will submit a claim request for you right away.
+Customer: I hope you actually do something, because this was unacceptable.","A customer is frustrated with a 6-hour flight delay and lack of updates, and the agent apologized, offered to help with compensation, and submitted a claim request.",Negative.
+"Customer: Hi, I just wanted to say your new mobile app update is amazing! It is so much easier to transfer money now.
+Agent: That is wonderful to hear! We worked hard on improving the experience. Is there anything else I can assist with?
+Customer: Nope, that is all. Just wanted to share some good feedback.
+Agent: We really appreciate that. Have a great day!","The customer expresses satisfaction with the new mobile app update, citing its ease of use for transferring money. They offer positive feedback and indicate that no further assistance is needed. The agent acknowledges the customer's praise and thanks them for sharing their experience.",Positive

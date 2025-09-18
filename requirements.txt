@@ -1,0 +1,4 @@
+numpy
+groq
+pandas
+python-dotenv

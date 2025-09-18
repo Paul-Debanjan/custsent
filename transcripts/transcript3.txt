@@ -1,0 +1,3 @@
+Customer: Hi, I just need to confirm my next billing date.
+Agent: Sure, give me a moment… Okay, your next payment is scheduled for the 12th.
+Customer: Ok.

@@ -1,0 +1,5 @@
+Customer: I am really frustrated! My flight was delayed for 6 hours yesterday and I got no updates.
+Agent: I am very sorry about that. Could I have your booking ID so I can check compensation options?
+Customer: It is 9A45K. Honestly, this ruined my plans.
+Agent: I completely understand your frustration. I will submit a claim request for you right away.
+Customer: I hope you actually do something, because this was unacceptable.
